@@ -1,5 +1,5 @@
 // swift-tools-version:5.9
-// Foldspace iOS SDK 0.1.0-beta.1: prebuilt XCFrameworks, attached to the release of the same version.
+// Foldspace iOS SDK 0.1.0: prebuilt XCFrameworks, attached to the release of the same version.
 import PackageDescription
 
 let package = Package(
@@ -14,12 +14,12 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Foldspace",
-            url: "https://github.com/foldspace-ai/foldspace-mobile-sdk/releases/download/0.1.0-beta.1/Foldspace.xcframework.zip",
+            url: "https://github.com/foldspace-ai/foldspace-mobile-sdk/releases/download/0.1.0/Foldspace.xcframework.zip",
             checksum: "b934ff777e18b3bb8ce1dcddf08cd1f1242d3e88fd304badf1dc5d2e70132e36"
         ),
         .binaryTarget(
             name: "FoldspaceSiriTool",
-            url: "https://github.com/foldspace-ai/foldspace-mobile-sdk/releases/download/0.1.0-beta.1/FoldspaceSiriTool.xcframework.zip",
+            url: "https://github.com/foldspace-ai/foldspace-mobile-sdk/releases/download/0.1.0/FoldspaceSiriTool.xcframework.zip",
             checksum: "2564bb3ea634a08ea7c462a89cf2193fdc38ee6234cd920c0675443ebc263a09"
         ),
     ]

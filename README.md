@@ -4,16 +4,14 @@ Adds the Foldspace Product Agent to native iOS and Android apps. This repository
 
 **Full documentation: [docs.foldspace.ai/mobile](https://docs.foldspace.ai/mobile/)**
 
-> **Beta.** The current version is `0.1.0-beta.1`. It doesn't work with production agents yet. Ask your Foldspace contact for access before you add it to an app. The iOS files in this beta aren't code-signed by Foldspace yet.
-
 ## Which setup do I need?
 
 | Your app | Install |
 | :--- | :--- |
 | Native iOS (Swift, SwiftUI, UIKit) | [iOS](#ios), below |
 | Native Android (Kotlin, Jetpack Compose, Views) | [Android](#android), below |
-| A web app inside a WebView (Capacitor, Cordova, Ionic) | Not this SDK: add the [web snippet](https://docs.foldspace.ai/start/install/) to your web app |
-| React Native, Flutter | Not supported yet |
+| A web app inside a WebView (Capacitor, Cordova, Ionic) | The web snippet in your web app: see [WebView apps](https://docs.foldspace.ai/customize/webview-apps/) |
+| React Native, Flutter | Not supported |
 
 ## iOS
 
@@ -25,13 +23,13 @@ Requires iOS 15 and Xcode 27.2 or later.
    https://github.com/foldspace-ai/foldspace-mobile-sdk
    ```
 
-   Set the dependency rule to **Exact Version**, `0.1.0-beta.1`, and add the **Foldspace** library to your app target.
+   Set the dependency rule to **Up to Next Major Version** from `0.1.0`, and add the **Foldspace** library to your app target.
 
    In a `Package.swift`:
 
    ```swift
    dependencies: [
-       .package(url: "https://github.com/foldspace-ai/foldspace-mobile-sdk", exact: "0.1.0-beta.1"),
+       .package(url: "https://github.com/foldspace-ai/foldspace-mobile-sdk", from: "0.1.0"),
    ],
    targets: [
        .target(name: "MyApp", dependencies: [
@@ -89,7 +87,7 @@ Requires `minSdk` 26 and Kotlin.
 
    ```kotlin
    dependencies {
-       implementation("ai.foldspace:foldspace:0.1.0-beta.1")
+       implementation("ai.foldspace:foldspace:0.1.0")
    }
    ```
 
