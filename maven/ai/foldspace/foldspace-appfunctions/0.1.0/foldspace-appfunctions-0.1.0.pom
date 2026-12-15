@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>ai.foldspace</groupId>
   <artifactId>foldspace-appfunctions</artifactId>
-  <version>0.1.0-beta.1</version>
+  <version>0.1.0</version>
   <packaging>aar</packaging>
   <name>foldspace-appfunctions</name>
   <description>Foldspace askAgent AppFunction for Gemini (Android 16+)</description>
@@ -22,7 +22,7 @@
     <dependency>
       <groupId>ai.foldspace</groupId>
       <artifactId>foldspace</artifactId>
-      <version>0.1.0-beta.1</version>
+      <version>0.1.0</version>
       <scope>compile</scope>
     </dependency>
     <dependency>

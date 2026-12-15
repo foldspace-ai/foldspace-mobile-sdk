@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>ai.foldspace</groupId>
   <artifactId>foldspace</artifactId>
-  <version>0.1.0-beta.1</version>
+  <version>0.1.0</version>
   <packaging>aar</packaging>
   <name>foldspace</name>
   <description>Foldspace Product Agent SDK for Android</description>

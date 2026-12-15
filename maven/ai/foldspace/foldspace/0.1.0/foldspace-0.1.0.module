@@ -3,7 +3,7 @@
   "component": {
     "group": "ai.foldspace",
     "module": "foldspace",
-    "version": "0.1.0-beta.1",
+    "version": "0.1.0",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -33,8 +33,8 @@
       ],
       "files": [
         {
-          "name": "foldspace-0.1.0-beta.1.aar",
-          "url": "foldspace-0.1.0-beta.1.aar",
+          "name": "foldspace-0.1.0.aar",
+          "url": "foldspace-0.1.0.aar",
           "size": 425670,
           "sha512": "e5e6f1e2f245b34ac36a6e84b9278d375364156471b754b4252c32d20a00ecce6d72525d092f36d10b26f2d781472582cf3eb81a128a83503c73d8a0a53eb45b",
           "sha256": "8680b8db3238085df2146e410884b18a71742dfc4d6759da0a359718660ade9d",
@@ -90,8 +90,8 @@
       ],
       "files": [
         {
-          "name": "foldspace-0.1.0-beta.1.aar",
-          "url": "foldspace-0.1.0-beta.1.aar",
+          "name": "foldspace-0.1.0.aar",
+          "url": "foldspace-0.1.0.aar",
           "size": 425670,
           "sha512": "e5e6f1e2f245b34ac36a6e84b9278d375364156471b754b4252c32d20a00ecce6d72525d092f36d10b26f2d781472582cf3eb81a128a83503c73d8a0a53eb45b",
           "sha256": "8680b8db3238085df2146e410884b18a71742dfc4d6759da0a359718660ade9d",

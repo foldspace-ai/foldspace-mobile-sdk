@@ -3,7 +3,7 @@
   "component": {
     "group": "ai.foldspace",
     "module": "foldspace-appfunctions",
-    "version": "0.1.0-beta.1",
+    "version": "0.1.0",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -27,7 +27,7 @@
           "group": "ai.foldspace",
           "module": "foldspace",
           "version": {
-            "requires": "0.1.0-beta.1"
+            "requires": "0.1.0"
           }
         },
         {
@@ -40,8 +40,8 @@
       ],
       "files": [
         {
-          "name": "foldspace-appfunctions-0.1.0-beta.1.aar",
-          "url": "foldspace-appfunctions-0.1.0-beta.1.aar",
+          "name": "foldspace-appfunctions-0.1.0.aar",
+          "url": "foldspace-appfunctions-0.1.0.aar",
           "size": 17884,
           "sha512": "b66472f3ae17fe7344183c0a8c17e1ae9be197509d982b945d0191a5c15b78637070a2209ab95565cb5155e837cfe0407732ca77c8f98a07747f1e654a6794bb",
           "sha256": "34f78d79fc339e3957abbf89f90aea951520ad4af0726727311e780d8488bd0e",
@@ -77,7 +77,7 @@
           "group": "ai.foldspace",
           "module": "foldspace",
           "version": {
-            "requires": "0.1.0-beta.1"
+            "requires": "0.1.0"
           }
         },
         {
@@ -90,8 +90,8 @@
       ],
       "files": [
         {
-          "name": "foldspace-appfunctions-0.1.0-beta.1.aar",
-          "url": "foldspace-appfunctions-0.1.0-beta.1.aar",
+          "name": "foldspace-appfunctions-0.1.0.aar",
+          "url": "foldspace-appfunctions-0.1.0.aar",
           "size": 17884,
           "sha512": "b66472f3ae17fe7344183c0a8c17e1ae9be197509d982b945d0191a5c15b78637070a2209ab95565cb5155e837cfe0407732ca77c8f98a07747f1e654a6794bb",
           "sha256": "34f78d79fc339e3957abbf89f90aea951520ad4af0726727311e780d8488bd0e",
