@@ -99,6 +99,8 @@ Foldspace.reset()   // at sign-out
 
 Only `id` is required. If the app has no sign-in, leave this step out and say so.
 
+Call `reset` only when a signed-in user signs out, never at launch: it clears the agent and loads it again. If the app has one listener for its sign-in state, it also runs at launch with no user. Do nothing in that case: remember whether a user was signed in, and call `reset` only then.
+
 ### 5. Share the API token
 
 Right after `start`. Return the token the app already sends to its own API, or `nil` when signed out:
@@ -234,6 +236,8 @@ Foldspace.reset()   // at sign-out
 ```
 
 Only `id` is required. If the app has no sign-in, leave this step out and say so.
+
+Call `reset` only when a signed-in user signs out, never at launch: it clears the agent and loads it again. If the app has one listener for its sign-in state, it also runs at launch with no user. Do nothing in that case: remember whether a user was signed in, and call `reset` only then.
 
 ### 5. Share the API token
 
