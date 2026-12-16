@@ -292,6 +292,6 @@ Then run the app. The launcher, a small button on the edge of the screen, shows 
 
 ## Next steps
 
-- Let the agent open the app's screens: https://docs.foldspace.ai/mobile/navigation.md
+- Open a screen of the app from an action: https://docs.foldspace.ai/mobile/navigation.md
 - Build actions that use the app's API: https://docs.foldspace.ai/mobile/actions.md
 - Configuration, remote switches and user consent: https://docs.foldspace.ai/mobile/configuration.md and https://docs.foldspace.ai/mobile/security.md
