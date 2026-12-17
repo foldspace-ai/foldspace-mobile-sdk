@@ -293,6 +293,6 @@ Then run the app. The launcher, a small button on the edge of the screen, shows 
 
 - Open a screen of the app from an action: https://docs.foldspace.ai/mobile/navigation.md
 - Build actions that use the app's API: https://docs.foldspace.ai/mobile/actions.md. They are hosted by Foldspace, so a change needs no app release.
-- The website and the app share the agent and its actions. Set `runsOn` on an action that works in some places only: a list of `"desktop"`, `"mobileWeb"` and `"mobileApp"`. Without it, the action is offered everywhere. An action that reads the web page needs `["desktop", "mobileWeb"]`.
+- The website and the app share the agent and its actions. Set `runsOn` on an action that works in some places only: a list of `"desktop"`, `"mobileWeb"`, `"ios"` and `"android"`. Without it, the action is offered everywhere. An action that reads the web page needs `["desktop", "mobileWeb"]`; one that needs the app needs `["ios", "android"]`. In the app, `ctx.frame.platform` is `"ios"` or `"android"`.
 - Navigation routes work on the website only. In the app, use an action that opens a screen.
 - Configuration and user consent: https://docs.foldspace.ai/mobile/configuration.md and https://docs.foldspace.ai/mobile/security.md
