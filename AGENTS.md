@@ -11,8 +11,8 @@ Never invent these. If one is missing, ask, or leave the placeholder and say so 
 
 | You need | Where it comes from |
 | :--- | :--- |
-| Product key | Agent Studio → Setup |
-| Agent name | Agent Studio → Setup |
+| Product key | Agent Studio → Setup: the `EU-…` value in the install snippet |
+| Agent name | Agent Studio → Setup: the **Agent Key** |
 | Environment | Production, unless the developer says the agent lives on Foldspace's development environment |
 | The user's stable id | The app's own signed-in user. Not the email. |
 | The app's API token | The function the app already uses to authenticate its own API calls |
@@ -139,7 +139,7 @@ struct AskAgentIntent: AppIntent {
 
     @MainActor
     func perform() async throws -> some IntentResult {
-        Foldspace.ask(request, source: "siri") // keep "siri": remote settings use it to turn Siri off
+        Foldspace.ask(request, source: "siri") // keep "siri": `systemAssistant: false` uses it to turn Siri off
         return .result()
     }
 }
@@ -280,7 +280,6 @@ Then run the app. The launcher, a small button on the edge of the screen, shows 
 - Use the public API only: https://docs.foldspace.ai/mobile/reference.md. Don't guess method names.
 - Never hard-code a user's token, and never log what `getAuthToken` returns.
 - Register small, specific host functions. Never one that opens any URL, reads any file or runs any query.
-- Hide sensitive views (account numbers, health data) from the agent: `.foldspaceMask()` on iOS, `foldspaceMask()` on Android.
 - Never call `Foldspace.setConsent(true)` unless the user agreed on one of the app's own screens.
 
 ## What to tell the developer when you finish
@@ -293,5 +292,7 @@ Then run the app. The launcher, a small button on the edge of the screen, shows 
 ## Next steps
 
 - Open a screen of the app from an action: https://docs.foldspace.ai/mobile/navigation.md
-- Build actions that use the app's API: https://docs.foldspace.ai/mobile/actions.md
-- Configuration, remote switches and user consent: https://docs.foldspace.ai/mobile/configuration.md and https://docs.foldspace.ai/mobile/security.md
+- Build actions that use the app's API: https://docs.foldspace.ai/mobile/actions.md. They are hosted by Foldspace, so a change needs no app release.
+- The website and the app share the agent and its actions. Set `runsOn` on an action that works in some places only: a list of `"desktop"`, `"mobileWeb"` and `"mobileApp"`. Without it, the action is offered everywhere. An action that reads the web page needs `["desktop", "mobileWeb"]`.
+- Navigation routes work on the website only. In the app, use an action that opens a screen.
+- Configuration and user consent: https://docs.foldspace.ai/mobile/configuration.md and https://docs.foldspace.ai/mobile/security.md
