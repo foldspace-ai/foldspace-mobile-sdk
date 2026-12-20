@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.foldspace",
+    "module": "foldspace",
+    "version": "0.1.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "foldspace-0.1.4.aar",
+          "url": "foldspace-0.1.4.aar",
+          "size": 437688,
+          "sha512": "11d3c48f7b37f8c36df95fd90957faecde18b1a8333474ee6e760ce79e4d3c66538e3760f0656c783b92ba3ff2548526a5987b9377374a974a4b6d7d96a75267",
+          "sha256": "9c164ed15b23b4962815db59c6cc32b64787e5d57476b67652f6018ef4deac71",
+          "sha1": "f2a244cfb8e27f0978a7f1fe05478f697cd22fbe",
+          "md5": "9de52cca2881175abdb1fe32c1a84682"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.14.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "foldspace-0.1.4.aar",
+          "url": "foldspace-0.1.4.aar",
+          "size": 437688,
+          "sha512": "11d3c48f7b37f8c36df95fd90957faecde18b1a8333474ee6e760ce79e4d3c66538e3760f0656c783b92ba3ff2548526a5987b9377374a974a4b6d7d96a75267",
+          "sha256": "9c164ed15b23b4962815db59c6cc32b64787e5d57476b67652f6018ef4deac71",
+          "sha1": "f2a244cfb8e27f0978a7f1fe05478f697cd22fbe",
+          "md5": "9de52cca2881175abdb1fe32c1a84682"
+        }
+      ]
+    }
+  ]
+}

@@ -23,13 +23,13 @@ Requires iOS 15 and Xcode 27.2 or later.
    https://github.com/foldspace-ai/foldspace-mobile-sdk
    ```
 
-   Set the dependency rule to **Up to Next Major Version** from `0.1.3`, and add the **Foldspace** library to your app target.
+   Set the dependency rule to **Up to Next Major Version** from `0.1.4`, and add the **Foldspace** library to your app target.
 
    In a `Package.swift`:
 
    ```swift
    dependencies: [
-       .package(url: "https://github.com/foldspace-ai/foldspace-mobile-sdk", from: "0.1.3"),
+       .package(url: "https://github.com/foldspace-ai/foldspace-mobile-sdk", from: "0.1.4"),
    ],
    targets: [
        .target(name: "MyApp", dependencies: [
@@ -87,7 +87,7 @@ Requires `minSdk` 26 and Kotlin.
 
    ```kotlin
    dependencies {
-       implementation("ai.foldspace:foldspace:0.1.3")
+       implementation("ai.foldspace:foldspace:0.1.4")
    }
    ```
 
