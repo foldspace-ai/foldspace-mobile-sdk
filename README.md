@@ -4,6 +4,8 @@ Adds the Foldspace Product Agent to native iOS and Android apps. This repository
 
 **Full documentation: [docs.foldspace.ai/mobile](https://docs.foldspace.ai/mobile/)**
 
+**Using a coding agent (Claude Code, Cursor, Codex)?** Give it [AGENTS.md](AGENTS.md): every step, the checks, and the fix for each build error.
+
 ## Which setup do I need?
 
 | Your app | Install |
@@ -23,7 +25,7 @@ Requires iOS 15 and Xcode 27.2 or later.
    https://github.com/foldspace-ai/foldspace-mobile-sdk
    ```
 
-   Set the dependency rule to **Up to Next Major Version** from `0.1.4`, and add the **Foldspace** library to your app target.
+   Set the dependency rule to **Up to Next Major Version** from `0.1.4`, and add the **Foldspace** library to your app target. If your app has its own Siri shortcuts (an `AppShortcutsProvider`), add **FoldspaceCore** instead. The code is the same.
 
    In a `Package.swift`:
 
@@ -69,7 +71,7 @@ Next: [Install on iOS](https://docs.foldspace.ai/mobile/install-ios/) covers Sir
 
 ## Android
 
-Requires `minSdk` 26 and Kotlin.
+Requires `minSdk` 26, `compileSdk` 36, Android Gradle Plugin 8.9.1 and Kotlin 2.1, or later.
 
 1. Add the Foldspace repository in `settings.gradle.kts`:
 
