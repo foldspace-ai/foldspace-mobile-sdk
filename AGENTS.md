@@ -39,7 +39,7 @@ Never invent these. If one is missing, ask, or leave the placeholder and say so 
 
 ### 2. Add the package
 
-Package URL `https://github.com/foldspace-ai/foldspace-mobile-sdk`, from version `0.1.3`. Pick one library. Both use `import Foldspace` and have the same API:
+Package URL `https://github.com/foldspace-ai/foldspace-mobile-sdk`, from version `0.1.4`. Pick one library. Both use `import Foldspace` and have the same API:
 
 | The app | Library |
 | :--- | :--- |
@@ -53,7 +53,7 @@ Add it to the **app target only**: not to widgets, extensions or tests. If sever
 
   ```
   /* XCRemoteSwiftPackageReference section */
-  <PKG> = { isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/foldspace-ai/foldspace-mobile-sdk"; requirement = { kind = upToNextMajorVersion; minimumVersion = 0.1.3; }; };
+  <PKG> = { isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/foldspace-ai/foldspace-mobile-sdk"; requirement = { kind = upToNextMajorVersion; minimumVersion = 0.1.4; }; };
   /* XCSwiftPackageProductDependency section */
   <PROD> = { isa = XCSwiftPackageProductDependency; package = <PKG>; productName = FoldspaceCore; };
   /* PBXBuildFile section */
@@ -204,7 +204,7 @@ In the app module's `build.gradle.kts`, or through the version catalog if the ap
 
 ```kotlin
 dependencies {
-    implementation("ai.foldspace:foldspace:0.1.3")
+    implementation("ai.foldspace:foldspace:0.1.4")
 }
 ```
 
